@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Precios — Somos Mantra · Tecnología que entiende tu negocio</title>
+<meta name="description" content="Precios claros y sin letra chica. Landing + WhatsApp desde $6,500 MXN. Pago 50/50. Sin contratos largos.">
+<link rel="icon" type="image/png" sizes="64x64" href="/img/SM-favicon-64.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/SM-favicon-32.png">
+<link rel="apple-touch-icon" href="/img/SM-favicon-64.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/SM-favicon-16.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:       #08090a;
+  --bg-panel: #0f1011;
+  --bg-surf:  #191a1b;
+  --bg-elev:  #28282c;
+  --bg-card:  rgba(255,255,255,0.02);
+  --bg-card2: rgba(255,255,255,0.04);
+  --text-1:   #f7f8f8;
+  --text-2:   #d0d6e0;
+  --text-3:   #8a8f98;
+  --text-4:   #62666d;
+  --teal:     #87e8d4;
+  --teal-h:   #a8f0e0;
+  --teal-s:   rgba(135,232,212,0.08);
+  --teal-s2:  rgba(135,232,212,0.12);
+  --teal-s3:  rgba(135,232,212,0.06);
+  --bd-sub:   rgba(255,255,255,0.05);
+  --bd-std:   rgba(255,255,255,0.08);
+  --bd-str:   rgba(255,255,255,0.12);
+  --f:        'Inter',-apple-system,sans-serif;
+  --fs:       'Syne',sans-serif;
+  --ff:       'kern' 1,'liga' 1,'calt' 1;
+  --r1:       4px;
+  --r2:       6px;
+  --r3:       8px;
+  --r4:       12px;
+}
+html{background:var(--bg);color:var(--text-1);font-family:var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{max-width:1080px;margin:0 auto;padding:0 28px 100px}
+a{text-decoration:none}
+em{font-style:normal;color:var(--teal)}
+
+/* ── NAV ── */
+nav{height:68px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--bd-sub);margin-bottom:0;position:sticky;top:0;z-index:100;background:rgba(8,9,10,.92);backdrop-filter:blur(18px)}
+.nl{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.nl-sym{flex-shrink:0}
+.nl-txt{display:flex;flex-direction:column;gap:1px;line-height:1}
+.nl-top{display:flex;align-items:baseline;gap:4px}
+.nl-somos{font-family:var(--f);font-size:11px;font-weight:300;letter-spacing:.06em;color:rgba(247,248,248,.4);text-transform:lowercase}
+.nl-mantra{font-family:var(--fs);font-size:16px;font-weight:800;letter-spacing:-.01em;color:var(--text-1);text-transform:uppercase}
+.nl-tag{font-family:var(--f);font-size:8.5px;font-weight:400;letter-spacing:.12em;color:var(--teal);text-transform:uppercase;opacity:.85}
+.nav-links{display:flex;gap:24px;align-items:center}
+.na{font-size:13px;font-weight:400;color:var(--text-3);transition:color .15s;font-feature-settings:var(--ff)}
+.na:hover{color:var(--text-1)}
+.na.active{color:var(--teal)}
+.nav-cta{background:var(--teal);color:var(--bg);font-family:var(--f);font-size:12px;font-weight:600;padding:8px 18px;border-radius:var(--r2);transition:background .15s;font-feature-settings:var(--ff)}
+.nav-cta:hover{background:var(--teal-h)}
+
+/* ── HERO ── */
+.hero{padding:72px 0 64px;border-bottom:1px solid var(--bd-sub);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:400px;height:400px;background:radial-gradient(circle,rgba(135,232,212,.04) 0%,transparent 65%);pointer-events:none}
+.badge-launch{display:inline-flex;align-items:center;gap:8px;background:rgba(240,168,85,.1);border:1px solid rgba(240,168,85,.2);border-radius:999px;padding:5px 14px;font-size:11px;font-weight:500;color:#f0a855;letter-spacing:.06em;margin-bottom:24px}
+.badge-dot{width:6px;height:6px;border-radius:50%;background:#f0a855;animation:pulse 2s ease infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:var(--fs);font-size:clamp(38px,5vw,64px);font-weight:800;letter-spacing:-.025em;line-height:1.06;margin-bottom:18px;color:var(--text-1)}
+.hero-sub{font-size:16px;font-weight:300;color:var(--text-3);line-height:1.75;max-width:480px;margin-bottom:36px;font-feature-settings:var(--ff)}
+.hero-trust{display:flex;gap:24px;flex-wrap:wrap}
+.trust-i{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:400;color:var(--text-4);font-feature-settings:var(--ff)}
+.trust-i svg{width:12px;height:12px;stroke:var(--teal);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+
+/* ── SECTION ── */
+.sec{padding:72px 0}
+.sec+.sec{border-top:1px solid var(--bd-sub)}
+.ey{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;font-feature-settings:var(--ff)}
+.sh{font-family:var(--fs);font-size:clamp(28px,3.5vw,42px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
+.ss{font-size:14px;font-weight:300;color:var(--text-3);line-height:1.75;max-width:500px;font-feature-settings:var(--ff)}
+
+/* ── MAIN PRICING CARDS ── */
+.pricing-main{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-top:40px}
+.pcard{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r4);overflow:hidden;transition:border-color .2s}
+.pcard.feat{border-color:rgba(135,232,212,.22)}
+.pcard-top{padding:28px 28px 22px;border-bottom:1px solid var(--bd-sub)}
+.pcard-badge{display:inline-flex;align-items:center;background:var(--teal-s);border:1px solid rgba(135,232,212,.14);border-radius:var(--r1);padding:2px 8px;font-size:10px;font-weight:500;color:var(--teal);letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px;font-feature-settings:var(--ff)}
+.pcard-badge.alt{background:rgba(255,255,255,.03);border-color:var(--bd-std);color:var(--text-4)}
+.pcard-name{font-family:var(--fs);font-size:22px;font-weight:800;letter-spacing:-.015em;color:var(--text-1);margin-bottom:8px}
+.pcard-desc{font-size:13px;font-weight:300;color:var(--text-3);line-height:1.7;font-feature-settings:var(--ff)}
+.pcard-price{padding:22px 28px;border-bottom:1px solid var(--bd-sub)}
+.price-from{font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-4);margin-bottom:4px;font-feature-settings:var(--ff)}
+.price-val{font-size:36px;font-weight:600;letter-spacing:-.02em;color:var(--text-1);line-height:1}
+.price-val small{font-size:14px;font-weight:300;color:var(--text-4);margin-left:5px;font-feature-settings:var(--ff)}
+.price-note{font-size:11px;font-weight:300;color:var(--text-4);margin-top:6px;font-style:italic;font-feature-settings:var(--ff)}
+.pcard-body{padding:22px 28px}
+.includes-label{font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;font-feature-settings:var(--ff)}
+.excludes-label{font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-4);margin-bottom:12px;margin-top:18px;font-feature-settings:var(--ff)}
+.inc-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.inc-list li{display:flex;align-items:flex-start;gap:9px;font-size:13px;font-weight:300;color:var(--text-2);line-height:1.4;font-feature-settings:var(--ff)}
+.inc-list li svg{width:13px;height:13px;flex-shrink:0;margin-top:1px}
+.exc-list{list-style:none;display:flex;flex-direction:column;gap:7px}
+.exc-list li{display:flex;align-items:flex-start;gap:9px;font-size:12px;font-weight:300;color:var(--text-4);line-height:1.45;font-feature-settings:var(--ff)}
+.exc-list li .x{color:rgba(255,90,90,.5);flex-shrink:0;font-size:13px;margin-top:1px}
+.exc-list li .opt{color:var(--teal);font-size:11px;margin-left:3px}
+.pcard-cta{padding:0 28px 28px}
+.cta-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--teal);color:var(--bg);font-family:var(--f);font-size:13px;font-weight:600;padding:13px;border-radius:var(--r3);border:none;cursor:pointer;text-decoration:none;transition:background .15s;font-feature-settings:var(--ff)}
+.cta-btn:hover{background:var(--teal-h)}
+.cta-btn.sec-btn{background:var(--bg-card2);color:var(--text-2);border:1px solid var(--bd-std)}
+.cta-btn.sec-btn:hover{border-color:var(--bd-str);color:var(--text-1)}
+.cta-btn svg{width:15px;height:15px;fill:currentColor;flex-shrink:0}
+
+/* ── EXTRAS STRIP ── */
+.extras{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.extra{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r3);padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.extra-icon{width:32px;height:32px;border:1px solid var(--bd-std);border-radius:var(--r2);display:flex;align-items:center;justify-content:center;background:var(--bg-card);flex-shrink:0}
+.extra-icon svg{width:15px;height:15px;stroke:var(--teal);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.extra-name{font-size:14px;font-weight:500;color:var(--text-1);letter-spacing:-.01em;font-feature-settings:var(--ff)}
+.extra-desc{font-size:12px;font-weight:300;color:var(--text-3);line-height:1.65;font-feature-settings:var(--ff)}
+.extra-price{font-size:16px;font-weight:500;color:var(--text-1);font-feature-settings:var(--ff)}
+.extra-price small{font-size:11px;font-weight:300;color:var(--text-4);margin-left:3px}
+
+/* ── COMPARISON TABLE ── */
+.comp-table{width:100%;border-collapse:collapse;margin-top:28px}
+.comp-table th{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-4);padding:10px 16px;text-align:left;border-bottom:1px solid var(--bd-sub);font-feature-settings:var(--ff)}
+.comp-table th:not(:first-child){text-align:center}
+.comp-table td{padding:13px 16px;font-size:13px;font-weight:300;color:var(--text-3);border-bottom:1px solid var(--bd-sub);font-feature-settings:var(--ff)}
+.comp-table td:not(:first-child){text-align:center}
+.comp-table tr:last-child td{border-bottom:none}
+.comp-table tr:hover td{background:var(--bg-panel)}
+.comp-table td:first-child{color:var(--text-2)}
+.check-ok{display:inline-flex;width:20px;height:20px;border-radius:50%;background:var(--teal-s);border:1px solid rgba(135,232,212,.2);align-items:center;justify-content:center}
+.check-ok svg{width:10px;height:10px;stroke:var(--teal);stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.check-no{display:inline-flex;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.02);border:1px solid var(--bd-sub);align-items:center;justify-content:center}
+.check-no svg{width:9px;height:9px;stroke:var(--text-4);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.check-opt{font-size:11px;color:var(--teal);font-weight:400}
+
+/* ── PAYMENT STRIP ── */
+.payment-strip{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r4);padding:28px 32px;display:flex;gap:48px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.pay-item{display:flex;align-items:center;gap:14px}
+.pay-num{font-family:var(--fs);font-size:32px;font-weight:800;color:var(--teal);line-height:1;flex-shrink:0}
+.pay-text strong{display:block;font-size:14px;font-weight:500;color:var(--text-1);margin-bottom:2px;font-feature-settings:var(--ff)}
+.pay-text span{font-size:12px;font-weight:300;color:var(--text-4);font-feature-settings:var(--ff)}
+.pay-divider{width:1px;height:48px;background:var(--bd-sub)}
+.pay-note{font-size:12px;font-weight:300;color:var(--text-4);line-height:1.7;max-width:280px;font-feature-settings:var(--ff)}
+
+/* ── LAUNCH BANNER ── */
+.launch-banner{background:rgba(240,168,85,.06);border:1px solid rgba(240,168,85,.18);border-radius:var(--r4);padding:22px 28px;display:flex;align-items:flex-start;gap:18px;margin-top:40px}
+.launch-ico{width:36px;height:36px;border-radius:var(--r2);background:rgba(240,168,85,.12);border:1px solid rgba(240,168,85,.2);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.launch-ico svg{width:16px;height:16px;stroke:#f0a855;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.launch-title{font-size:14px;font-weight:600;color:var(--text-1);margin-bottom:4px;font-feature-settings:var(--ff)}
+.launch-desc{font-size:13px;font-weight:300;color:var(--text-3);line-height:1.7;font-feature-settings:var(--ff)}
+.launch-desc strong{color:#f0a855;font-weight:500}
+
+/* ── FAQ ── */
+.faq-list{border:1px solid var(--bd-sub);border-radius:var(--r4);overflow:hidden;margin-top:32px}
+.faq-item{border-bottom:1px solid var(--bd-sub)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;background:none;border:none;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;text-align:left;transition:background .15s;font-family:var(--f)}
+.faq-q:hover{background:var(--bg-panel)}
+.faq-qt{font-size:14px;font-weight:500;color:var(--text-1);line-height:1.45;font-feature-settings:var(--ff)}
+.faq-ico{width:18px;height:18px;border:1px solid var(--bd-std);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s}
+.faq-q.open .faq-ico{border-color:rgba(135,232,212,.3);background:var(--teal-s);transform:rotate(45deg)}
+.faq-ico svg{width:10px;height:10px;stroke:var(--text-3);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.faq-q.open .faq-ico svg{stroke:var(--teal)}
+.faq-a{display:none;padding:0 24px 20px;font-size:13px;font-weight:300;line-height:1.75;color:var(--text-3);font-feature-settings:var(--ff)}
+.faq-a.open{display:block}
+.faq-a a{color:var(--teal)}
+
+/* ── CTA FINAL ── */
+.cta-final{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r4);padding:48px;text-align:center;position:relative;overflow:hidden;margin-top:40px}
+.cta-final::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(135,232,212,.05) 0%,transparent 65%);pointer-events:none}
+.cta-final h2{font-family:var(--fs);font-size:clamp(28px,4vw,42px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:14px;position:relative}
+.cta-final p{font-size:15px;font-weight:300;color:var(--text-3);line-height:1.75;max-width:420px;margin:0 auto 32px;position:relative;font-feature-settings:var(--ff)}
+.cta-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;position:relative}
+.btn-wa-big{display:inline-flex;align-items:center;gap:9px;background:var(--teal);color:var(--bg);font-family:var(--f);font-size:14px;font-weight:600;padding:14px 28px;border-radius:var(--r3);text-decoration:none;transition:background .15s;font-feature-settings:var(--ff)}
+.btn-wa-big:hover{background:var(--teal-h)}
+.btn-wa-big svg{width:16px;height:16px;fill:currentColor;flex-shrink:0}
+.btn-brief{display:inline-flex;align-items:center;gap:8px;background:var(--bg-card2);color:var(--text-2);font-family:var(--f);font-size:13px;font-weight:500;padding:13px 22px;border-radius:var(--r3);border:1px solid var(--bd-std);text-decoration:none;transition:all .15s;font-feature-settings:var(--ff)}
+.btn-brief:hover{border-color:var(--bd-str);color:var(--text-1)}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--bd-sub);padding:22px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fcopy{font-size:11px;font-weight:300;color:var(--text-4);font-feature-settings:var(--ff)}
+.fback{font-size:11px;font-weight:300;color:var(--text-4);font-feature-settings:var(--ff)}
+.fback a{color:var(--teal)}
+
+/* ── REVEAL ── */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.rv.on{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:860px){
+  .pricing-main{grid-template-columns:1fr}
+  .extras{grid-template-columns:1fr}
+  nav .nav-links .na:not(.nav-cta){display:none}
+  .payment-strip{gap:24px}
+  .pay-divider{display:none}
+  .cta-final{padding:32px 24px}
+  .launch-banner{flex-direction:column;gap:12px}
+  body{padding:0 18px 80px}
+}
+@media(max-width:540px){
+  .extras{grid-template-columns:1fr}
+  .comp-table{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nl">
+    <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26" class="nl-sym">
+      <polyline points="10,66 10,18 40,48 70,18 70,66" stroke="#87e8d4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="10" y1="66" x2="70" y2="66" stroke="#87e8d4" stroke-width="3.4" stroke-linecap="round"/>
+      <circle cx="40" cy="48" r="5" fill="#87e8d4"/>
+    </svg>
+    <div class="nl-txt">
+      <div class="nl-top">
+        <span class="nl-somos">somos</span>
+        <span class="nl-mantra">Mantra</span>
+      </div>
+      <span class="nl-tag">Tecnología que entiende tu negocio</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="/" class="na">Inicio</a>
+    <a href="/#demos" class="na">Portafolio</a>
+    <a href="/precios.html" class="na active">Precios</a>
+    <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20vi%20los%20precios%20y%20me%20interesa%20cotizar" target="_blank" class="na nav-cta">Cotizar ahora</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge-launch">
+    <div class="badge-dot"></div>
+    Precios de lanzamiento · 2026
+  </div>
+  <h1>Precios claros.<br><em>Sin letra chica.</em></h1>
+  <p class="hero-sub">Lo que ves es lo que pagas. Sin letra chica, sin costos que aparecen al final. Pago 50% al iniciar · 50% al entregar.</p>
+  <div class="hero-trust">
+    <div class="trust-i"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Precio fijo desde el inicio</div>
+    <div class="trust-i"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Entrega en 7 días hábiles</div>
+    <div class="trust-i"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Precio fijo desde la propuesta</div>
+    <div class="trust-i"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Trato directo con Andrés</div>
+  </div>
+</div>
+
+<!-- PRICING SECTION -->
+<div class="sec">
+  <div class="ey rv">Soluciones</div>
+  <h2 class="sh rv">Elige lo que<br>necesita tu negocio.</h2>
+
+  <div class="pricing-main rv">
+
+    <!-- OFERTA PRINCIPAL -->
+    <div class="pcard feat">
+      <div class="pcard-top">
+        <div class="pcard-badge">Oferta principal</div>
+        <div class="pcard-name">Landing + WhatsApp conectado</div>
+        <p class="pcard-desc">Tu negocio en línea, listo para captar prospectos por WhatsApp. Una página diseñada desde cero con un flujo que lleva a cada visitante directo a tu WhatsApp — sin que tú estés al pendiente.</p>
+      </div>
+      <div class="pcard-price">
+        <div class="price-from">Desde</div>
+        <div class="price-val">$6,500 MXN<small>pago único</small></div>
+        <div class="price-note">Precio fijo. El alcance se define en el brief antes de iniciar.</div>
+      </div>
+      <div class="pcard-body">
+        <div class="includes-label">Qué incluye</div>
+        <ul class="inc-list">
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Página web hasta 5 secciones, diseño único</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Flujo conectado directo a tu WhatsApp</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Diseño desde cero con tu identidad y colores</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Adaptado a celular y computadora</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>2 rondas de revisión incluidas</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Entrega en 7 días hábiles</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Pago 50% al iniciar · 50% al entregar</li>
+        </ul>
+        <div class="excludes-label">No incluye</div>
+        <ul class="exc-list">
+          <li><span class="x">✕</span>Dominio y hosting <span class="opt">(extra opcional $1,800/año)</span></li>
+          <li><span class="x">✕</span>Redacción de textos — el cliente provee el contenido</li>
+          <li><span class="x">✕</span>Fotografías o imágenes — el cliente provee los archivos</li>
+          <li><span class="x">✕</span>E-commerce o tienda en línea — cotización por separado</li>
+          <li><span class="x">✕</span>Cambios de alcance después de aprobado el brief</li>
+        </ul>
+      </div>
+      <div class="pcard-cta">
+        <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20vi%20los%20precios%20en%20tu%20p%C3%A1gina%20y%20me%20interesa%20cotizar%20la%20Landing%20%2B%20WhatsApp" target="_blank" class="cta-btn">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Quiero esto para mi negocio
+        </a>
+      </div>
+    </div>
+
+    <!-- SISTEMA A MEDIDA -->
+    <div class="pcard">
+      <div class="pcard-top">
+        <div class="pcard-badge alt">Para operaciones más complejas</div>
+        <div class="pcard-name">Sistema / Panel a medida</div>
+        <p class="pcard-desc">Control total de tu operación — inventario, clientes, pedidos, reportes. Un panel que se adapta exactamente a tu giro y tu equipo.</p>
+      </div>
+      <div class="pcard-price">
+        <div class="price-from">Desde</div>
+        <div class="price-val">$25,000 MXN<small>según alcance</small></div>
+        <div class="price-note">Cotizamos según el brief. Precio fijo por fase, sin sorpresas.</div>
+      </div>
+      <div class="pcard-body">
+        <div class="includes-label">Qué incluye</div>
+        <ul class="inc-list">
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Panel web con login por roles</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Módulo central según tu operación</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Base de datos + reportes básicos</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Capacitación incluida (1 sesión grabada)</li>
+          <li><svg viewBox="0 0 24 24" stroke="#87e8d4" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Pago por fases — 50/50 en cada sprint</li>
+        </ul>
+        <div class="excludes-label">No incluye</div>
+        <ul class="exc-list">
+          <li><span class="x">✕</span>App móvil nativa (iOS / Android)</li>
+          <li><span class="x">✕</span>Integraciones con SAT, ERP o sistemas externos</li>
+          <li><span class="x">✕</span>Módulos adicionales fuera del brief inicial</li>
+        </ul>
+      </div>
+      <div class="pcard-cta">
+        <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20me%20interesa%20cotizar%20un%20sistema%20o%20panel%20a%20medida%20para%20mi%20negocio" target="_blank" class="cta-btn sec-btn">
+          Agendar llamada para cotizar →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXTRAS OPCIONALES -->
+  <div class="ey rv" style="margin-top:40px">Servicios adicionales opcionales</div>
+  <div class="extras rv">
+    <div class="extra">
+      <div class="extra-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.81-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg></div>
+      <div>
+        <div class="extra-name">Dominio + Hosting</div>
+        <div class="extra-desc">Registro del dominio de tu negocio y hospedaje del sitio. SSL incluido. Configuración completa.</div>
+      </div>
+      <div class="extra-price">$1,800 MXN<small>/año</small></div>
+    </div>
+    <div class="extra">
+      <div class="extra-icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+      <div>
+        <div class="extra-name">Mantenimiento mensual</div>
+        <div class="extra-desc">Hasta 2 horas de cambios menores: textos, imágenes, ajustes. <strong style="color:var(--text-2)">No incluye</strong> nuevas funciones ni rediseños. Sin contrato mínimo.</div>
+      </div>
+      <div class="extra-price">$500 MXN<small>/mes · opcional</small></div>
+    </div>
+    <div class="extra">
+      <div class="extra-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+      <div>
+        <div class="extra-name">Urgencia (menos de 7 días)</div>
+        <div class="extra-desc">Proyectos con entrega en menos de 7 días hábiles. Disponibilidad sujeta a agenda. Se aplica sobre el precio base.</div>
+      </div>
+      <div class="extra-price">+40%<small>sobre el precio</small></div>
+    </div>
+  </div>
+</div>
+
+<!-- TABLA COMPARATIVA -->
+<div class="sec">
+  <div class="ey rv">Comparativa</div>
+  <h2 class="sh rv">¿Qué incluye<br>cada solución?</h2>
+  <table class="comp-table rv">
+    <thead>
+      <tr>
+        <th style="width:40%">Característica</th>
+        <th>Landing + WA</th>
+        <th>Sistema</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Diseño desde cero</td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td></tr>
+      <tr><td>Adaptado a celular</td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td></tr>
+      <tr><td>Flujo conectado a WhatsApp</td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td><td><span class="check-opt">Opcional</span></td></tr>
+      <tr><td>Login por roles de usuario</td><td><span class="check-no"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span></td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td></tr>
+      <tr><td>Base de datos / inventario</td><td><span class="check-no"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span></td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td></tr>
+      <tr><td>Reportes y dashboards</td><td><span class="check-no"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span></td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td></tr>
+      <tr><td>Entrega en 7 días</td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td><td><span class="check-no"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span></td></tr>
+      <tr><td>Pago único</td><td><span class="check-ok"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span></td><td><span class="check-opt">Por fases</span></td></tr>
+      <tr><td>Dominio + hosting</td><td><span class="check-opt">Extra $1,800/año</span></td><td><span class="check-opt">Extra $1,800/año</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- FORMA DE PAGO -->
+<div class="sec">
+  <div class="ey rv">Forma de pago</div>
+  <h2 class="sh rv">Simple y justo<br>para los dos.</h2>
+  <div class="payment-strip rv">
+    <div class="pay-item">
+      <div class="pay-num">50%</div>
+      <div class="pay-text">
+        <strong>Al iniciar el proyecto</strong>
+        <span>Una vez aprobado el brief y la propuesta</span>
+      </div>
+    </div>
+    <div class="pay-divider"></div>
+    <div class="pay-item">
+      <div class="pay-num">50%</div>
+      <div class="pay-text">
+        <strong>Al entregar el proyecto</strong>
+        <span>Cuando el resultado está listo y aprobado</span>
+      </div>
+    </div>
+    <div class="pay-divider"></div>
+    <p class="pay-note">Transferencia bancaria o depósito. Sin tarjeta requerida. El plazo empieza cuando llega el anticipo — no antes.</p>
+  </div>
+
+  <!-- LAUNCH BANNER -->
+  <div class="launch-banner rv">
+    <div class="launch-ico">
+      <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    </div>
+    <div>
+      <div class="launch-title">Precio de lanzamiento 2026</div>
+      <div class="launch-desc">Somos Mantra está en su primera etapa de operación. Estos precios reflejan ese momento — sin intermediarios, sin estructura de agencia, sin overhead innecesario. Trato directo, entrega rápida, precio honesto.</div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="sec">
+  <div class="ey rv">Preguntas frecuentes</div>
+  <h2 class="sh rv">Lo que suelen<br>preguntar.</h2>
+  <div class="faq-list rv">
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿El precio puede cambiar después de cotizar?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">No. El precio que aparece en tu propuesta es el precio final, siempre que el alcance no cambie. Si durante el proyecto pides algo que no estaba en el brief original, se cotiza por separado antes de ejecutarlo. Sin sorpresas.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Qué pasa si no me gusta el resultado?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Incluimos 2 rondas de revisión completas. Antes de iniciar el diseño compartimos la dirección visual para que apruebes el camino — así evitamos sorpresas al final. Si algo no está bien en las revisiones, lo corregimos sin costo adicional.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Necesito tener mis textos e imágenes listos?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Sí. El contenido (textos, fotos, logotipo) lo provee el cliente en los primeros 2 días del proyecto. Si no tienes los materiales listos, el plazo de entrega empieza cuando los recibo, no cuando se paga el anticipo. Si necesitas ayuda con el texto, podemos cotizarlo como extra.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿El dominio y hosting están incluidos?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">No están incluidos en el precio base — son un extra opcional de $1,800 MXN/año. Si ya tienes hosting o dominio, lo usamos sin costo adicional. Si prefieres manejarlo tú mismo, te doy instrucciones para hacerlo.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Con quién voy a trabajar durante el proyecto?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Directamente con Andrés — fundador, diseñador y desarrollador. No hay ejecutivos de cuenta ni intermediarios. El número de WhatsApp con el que cotizas es el mismo con el que trabajas todo el proyecto.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Qué es exactamente el "flujo conectado a WhatsApp"?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Es un formulario o botón en tu página que, al hacer clic, abre WhatsApp con un mensaje pre-llenado según lo que el cliente quiere (cotización, cita, información). El cliente llega a tu chat con el contexto ya dado — tú solo respondes. No es un bot con IA, es algo simple y efectivo que funciona desde el día 1.</div></div>
+  </div>
+</div>
+
+<!-- CTA FINAL -->
+<div class="cta-final rv">
+  <h2>¿Listo para<br><em>arrancar?</em></h2>
+  <p>Cuéntame de tu negocio y te mando una propuesta clara en menos de 24 horas.</p>
+  <div class="cta-btns">
+    <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20vi%20los%20precios%20en%20tu%20p%C3%A1gina%20y%20me%20interesa%20cotizar" target="_blank" class="btn-wa-big">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Escribir a Andrés
+    </a>
+    <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20tengo%20una%20duda%20sobre%20los%20precios" target="_blank" class="btn-brief">Tengo una pregunta →</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="nl" style="gap:8px">
+    <svg viewBox="0 0 80 80" fill="none" width="18" height="18">
+      <polyline points="10,66 10,18 40,48 70,18 70,66" stroke="#87e8d4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="10" y1="66" x2="70" y2="66" stroke="#87e8d4" stroke-width="3.4" stroke-linecap="round"/>
+      <circle cx="40" cy="48" r="5" fill="#87e8d4"/>
+    </svg>
+    <span style="font-family:var(--fs);font-size:13px;font-weight:800;color:var(--text-3)">Somos Mantra</span>
+  </div>
+  <span class="fcopy">© 2026 · Monterrey, NL · somosmantra.com</span>
+  <span class="fback"><a href="/">← Volver al inicio</a></span>
+</footer>
+
+<script>
+// Reveal on scroll
+const obs = new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('on')})},{threshold:.07})
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el))
+
+// FAQ accordion
+function toggleFaq(btn){
+  const isOpen = btn.classList.contains('open')
+  document.querySelectorAll('.faq-q.open').forEach(b=>{b.classList.remove('open');b.nextElementSibling.classList.remove('open')})
+  if(!isOpen){btn.classList.add('open');btn.nextElementSibling.classList.add('open')}
+}
+</script>
+</body>
+</html>

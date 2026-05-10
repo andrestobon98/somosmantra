@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="64x64" href="/img/SM-favicon-64.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/SM-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/SM-favicon-16.png">
+<link rel="apple-touch-icon" href="/img/SM-favicon-64.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Somos Mantra — Tecnología que entiende tu negocio · Monterrey</title>
+<meta name="description" content="Páginas web, bots de WhatsApp y sistemas ERP para PYMES en Monterrey. Entrega en 7 días. Trato directo. Soporte real.">
+
+<!-- OG / WhatsApp / Social Preview -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://somosmantra.com">
+<meta property="og:title" content="Somos Mantra — Tecnología que entiende tu negocio">
+<meta property="og:description" content="Páginas web, bots de WhatsApp y sistemas ERP para PYMES en Monterrey. Entrega en 7 días. Trato directo. Sin contratos largos.">
+<meta property="og:image" content="https://somosmantra.com/img/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Somos Mantra">
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Somos Mantra — Tecnología que entiende tu negocio">
+<meta name="twitter:description" content="Páginas web, bots de WhatsApp y sistemas ERP para PYMES en Monterrey. Entrega en 7 días. Trato directo.">
+<meta name="twitter:image" content="https://somosmantra.com/img/og-preview.jpg">
+<!-- WhatsApp usa og: tags arriba, estas líneas refuerzan -->
+<meta name="theme-color" content="#08090a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;overflow-x:hidden}
+
+:root{
+  --bg:       #08090a;
+  --bg-panel: #0f1011;
+  --bg-surf:  #191a1b;
+  --bg-elev:  #28282c;
+  --bg-card:  rgba(255,255,255,0.02);
+  --bg-card2: rgba(255,255,255,0.04);
+  --text-1:   #f7f8f8;
+  --text-2:   #d0d6e0;
+  --text-3:   #8a8f98;
+  --text-4:   #62666d;
+  --brand:    #2D6A4F;
+  --teal:     #87e8d4;
+  --teal-h:   #a8f0e0;
+  --teal-s:   rgba(135,232,212,0.08);
+  --teal-s2:  rgba(135,232,212,0.12);
+  --teal-s3:  rgba(135,232,212,0.06);
+  --bd-sub:   rgba(255,255,255,0.05);
+  --bd-std:   rgba(255,255,255,0.08);
+  --bd-str:   rgba(255,255,255,0.12);
+  --f:        'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --ff:       "cv01","ss03";
+  --r1: 2px; --r2: 6px; --r3: 8px; --r4: 12px; --r5: 9999px;
+}
+
+body{font-family:var(--f);font-feature-settings:var(--ff);background:var(--bg);color:var(--text-1);-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:900;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;background:rgba(8,9,10,0.88);backdrop-filter:blur(24px) saturate(160%);border-bottom:1px solid var(--bd-sub);transition:border-color .2s}
+.nl{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.nl-sym{flex-shrink:0}
+.nl-txt{display:flex;flex-direction:column;gap:1px;line-height:1}
+.nl-top{display:flex;align-items:baseline;gap:4px;line-height:1}
+.nl-somos{font-family:'Inter',sans-serif;font-size:11px;font-weight:300;letter-spacing:.06em;color:rgba(247,248,248,.5);text-transform:lowercase}
+.nl-mantra{font-family:'Syne',sans-serif;font-size:16px;font-weight:800;letter-spacing:-.01em;color:var(--text-1);text-transform:uppercase}
+.nl-tag{font-family:'Inter',sans-serif;font-size:8.5px;font-weight:400;letter-spacing:.12em;color:var(--teal);text-transform:uppercase;opacity:.85}
+.nc{display:flex;gap:2px}
+.na{font-size:13px;font-weight:400;letter-spacing:-0.13px;color:var(--text-3);text-decoration:none;padding:5px 11px;border-radius:var(--r2);transition:color .15s,background .15s;font-feature-settings:var(--ff)}
+.na:hover{color:var(--text-1);background:var(--bg-card2)}
+.nr{display:flex;gap:8px;align-items:center}
+.nb{font-size:13px;font-weight:500;letter-spacing:-0.13px;color:var(--text-2);background:var(--bg-card);border:1px solid var(--bd-std);border-radius:var(--r2);padding:5px 13px;cursor:pointer;text-decoration:none;transition:all .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.nb:hover{color:var(--text-1);border-color:var(--bd-str)}
+.np{font-size:13px;font-weight:500;letter-spacing:-0.13px;color:var(--bg);background:var(--teal);border:none;border-radius:var(--r2);padding:5px 13px;cursor:pointer;text-decoration:none;transition:all .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.np:hover{background:var(--teal-h)}
+
+/* HAMBURGER */
+.n-ham{display:none;flex-direction:column;gap:4px;background:none;border:none;cursor:pointer;padding:6px;border-radius:var(--r2)}
+.n-ham span{display:block;width:18px;height:1.5px;background:var(--text-3);border-radius:2px;transition:all .2s}
+.n-ham.open span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.n-ham.open span:nth-child(2){opacity:0}
+.n-ham.open span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+
+/* MOBILE DRAWER */
+.nmob{display:none;position:fixed;top:52px;left:0;right:0;z-index:890;background:rgba(8,9,10,0.97);backdrop-filter:blur(24px);border-bottom:1px solid var(--bd-sub);padding:16px 20px 20px;flex-direction:column;gap:2px}
+.nmob.open{display:flex}
+.nmob .na{font-size:15px;padding:10px 12px}
+.nmob-ctas{display:flex;flex-direction:column;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--bd-sub)}
+.nmob-ctas .np,.nmob-ctas .nb{display:block;text-align:center;padding:11px 16px;font-size:14px}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:100px 24px 72px;position:relative;overflow:hidden;text-align:center}
+.hg1{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(45,106,79,.14) 0%,transparent 65%);top:-180px;left:50%;transform:translateX(-50%);pointer-events:none}
+.hg2{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(135,232,212,.05) 0%,transparent 65%);bottom:-100px;right:5%;pointer-events:none}
+.hg3{position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(135,232,212,.04) 0%,transparent 65%);bottom:10%;left:5%;pointer-events:none}
+.hbadge{display:inline-flex;align-items:center;gap:6px;background:var(--teal-s);border:1px solid rgba(135,232,212,.14);border-radius:var(--r5);padding:4px 12px 4px 8px;margin-bottom:28px}
+.hdot{width:5px;height:5px;border-radius:50%;background:var(--teal);animation:pdot 2s ease infinite}
+@keyframes pdot{0%,100%{opacity:1}50%{opacity:.3}}
+.hbt{font-size:11px;font-weight:500;letter-spacing:-0.13px;color:var(--teal);font-feature-settings:var(--ff)}
+h1.hh{font-size:clamp(38px,5.5vw,64px);font-weight:500;line-height:1.0;letter-spacing:-1.408px;color:var(--text-1);max-width:700px;margin-bottom:20px;font-feature-settings:var(--ff)}
+h1.hh em{font-style:normal;background:linear-gradient(135deg,var(--teal),rgba(135,232,212,.55));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hsub{font-size:17px;font-weight:300;line-height:1.7;letter-spacing:-0.165px;color:var(--text-3);max-width:460px;margin-bottom:32px;font-feature-settings:var(--ff)}
+.hsub strong{color:var(--text-2);font-weight:400}
+.hact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:48px}
+.bp{display:inline-flex;align-items:center;gap:7px;background:var(--teal);color:var(--bg);font-size:14px;font-weight:500;letter-spacing:-0.13px;padding:9px 18px;border-radius:var(--r2);border:none;cursor:pointer;text-decoration:none;transition:all .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.bp:hover{background:var(--teal-h);transform:translateY(-1px)}
+.bg-btn{display:inline-flex;align-items:center;gap:7px;background:var(--bg-card);color:var(--text-2);font-size:14px;font-weight:400;letter-spacing:-0.13px;padding:9px 18px;border-radius:var(--r2);border:1px solid var(--bd-std);cursor:pointer;text-decoration:none;transition:all .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.bg-btn:hover{color:var(--text-1);border-color:var(--bd-str);background:var(--bg-card2)}
+.hpills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.hpill{display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid var(--bd-sub);border-radius:var(--r5);padding:4px 10px 4px 7px;font-size:12px;font-weight:500;color:var(--text-4);font-feature-settings:var(--ff)}
+.hpill svg{width:12px;height:12px;stroke:var(--teal);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+
+/* PROOF BAR */
+.pbar{border-top:1px solid var(--bd-sub);border-bottom:1px solid var(--bd-sub);height:48px;display:flex;align-items:center;justify-content:center;gap:40px;padding:0 24px;overflow-x:auto}
+.pi{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:500;letter-spacing:-0.13px;color:var(--text-4);white-space:nowrap;font-feature-settings:var(--ff)}
+.pi svg{width:13px;height:13px;stroke:var(--text-4);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+
+/* SECTION BASE */
+.swrap{border-top:1px solid var(--bd-sub)}
+.sinner{max-width:1080px;margin:0 auto;padding:80px 28px}
+.spanel{background:var(--bg-panel);border-top:1px solid var(--bd-sub)}
+.spanel .sinner{max-width:1080px;margin:0 auto;padding:80px 28px}
+.ey{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;font-feature-settings:var(--ff)}
+.ey::before{content:'';display:inline-block;width:16px;height:1px;background:var(--teal)}
+.sh{font-size:clamp(26px,3.5vw,48px);font-weight:500;line-height:1.0;letter-spacing:-1.056px;color:var(--text-1);margin-bottom:12px;font-feature-settings:var(--ff)}
+.sh em{font-style:normal;color:var(--text-3)}
+.ss{font-size:15px;font-weight:300;line-height:1.7;letter-spacing:-0.165px;color:var(--text-3);max-width:460px;font-feature-settings:var(--ff)}
+
+/* PROBLEMA */
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--bd-sub);margin-top:52px;border:1px solid var(--bd-sub);border-radius:var(--r4);overflow:hidden}
+.pc{background:var(--bg);padding:30px 26px;transition:background .2s}
+.pc:hover{background:var(--bg-panel)}
+.pnum{font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-4);margin-bottom:18px;font-feature-settings:var(--ff)}
+.pico{width:34px;height:34px;border:1px solid var(--bd-std);border-radius:var(--r3);display:flex;align-items:center;justify-content:center;margin-bottom:14px;background:var(--bg-card);transition:all .2s}
+.pc:hover .pico{border-color:rgba(135,232,212,.2);background:var(--teal-s)}
+.pico svg{width:16px;height:16px;stroke:var(--text-3);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s}
+.pc:hover .pico svg{stroke:var(--teal)}
+.pt{font-size:14px;font-weight:600;letter-spacing:-0.165px;color:var(--text-1);margin-bottom:8px;font-feature-settings:var(--ff)}
+.pd{font-size:13px;font-weight:300;line-height:1.7;letter-spacing:-0.13px;color:var(--text-3);font-feature-settings:var(--ff)}
+
+/* SERVICIOS */
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:52px}
+.sc{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r4);overflow:hidden;transition:border-color .2s,transform .2s;position:relative}
+.sc:hover{border-color:rgba(135,232,212,.14);transform:translateY(-2px)}
+.sc.feat{border-color:rgba(135,232,212,.18)}
+.sctop{padding:26px 22px 18px;border-bottom:1px solid var(--bd-sub)}
+.sbadge{display:inline-flex;align-items:center;background:var(--teal-s);border:1px solid rgba(135,232,212,.12);border-radius:var(--r1);padding:2px 7px;font-size:10px;font-weight:500;color:var(--teal);letter-spacing:.04em;text-transform:uppercase;margin-bottom:14px;font-feature-settings:var(--ff)}
+.sico{width:38px;height:38px;background:var(--bg-card);border:1px solid var(--bd-std);border-radius:var(--r3);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.sico svg{width:17px;height:17px;stroke:var(--teal);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.sname{font-size:16px;font-weight:600;letter-spacing:-0.24px;color:var(--text-1);margin-bottom:7px;font-feature-settings:var(--ff)}
+.sdesc{font-size:13px;font-weight:300;line-height:1.7;letter-spacing:-0.13px;color:var(--text-3);font-feature-settings:var(--ff)}
+.scbody{padding:18px 22px}
+.sflist{list-style:none;display:flex;flex-direction:column;gap:7px;margin-bottom:20px}
+.sflist li{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:400;letter-spacing:-0.13px;color:var(--text-2);font-feature-settings:var(--ff)}
+.sflist li::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--teal);flex-shrink:0}
+.spwrap{padding-top:14px;border-top:1px solid var(--bd-sub)}
+.splbl{font-size:10px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--text-4);margin-bottom:3px;font-feature-settings:var(--ff)}
+.spp{font-size:22px;font-weight:500;letter-spacing:-0.288px;color:var(--text-1);font-feature-settings:var(--ff)}
+.spp small{font-size:12px;font-weight:300;color:var(--text-4);margin-left:4px;font-feature-settings:var(--ff)}
+.spnote{font-size:11px;font-weight:300;color:var(--text-4);margin-top:4px;font-style:italic;font-feature-settings:var(--ff)}
+.scta{display:block;width:100%;margin-top:14px;background:var(--bg-card);border:1px solid var(--bd-std);border-radius:var(--r2);padding:9px;font-family:var(--f);font-feature-settings:var(--ff);font-size:13px;font-weight:500;letter-spacing:-0.13px;color:var(--text-2);cursor:pointer;text-decoration:none;text-align:center;transition:all .15s}
+.scta:hover{color:var(--text-1);border-color:var(--bd-str);background:var(--bg-card2)}
+.sc.feat .scta{background:var(--teal);border-color:transparent;color:var(--bg)}
+.sc.feat .scta:hover{background:var(--teal-h)}
+
+/* PROCESO */
+.progrid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;border:1px solid var(--bd-sub);border-radius:var(--r4);overflow:hidden}
+.paso{padding:26px 22px;border-right:1px solid var(--bd-sub);background:var(--bg);transition:background .2s}
+.paso:last-child{border-right:none}
+.paso:hover{background:var(--bg-panel)}
+.pason{font-size:10px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin-bottom:14px;font-feature-settings:var(--ff)}
+.pasot{font-size:14px;font-weight:600;letter-spacing:-0.165px;color:var(--text-1);margin-bottom:7px;font-feature-settings:var(--ff)}
+.pasod{font-size:12px;font-weight:300;line-height:1.7;letter-spacing:-0.13px;color:var(--text-3);font-feature-settings:var(--ff)}
+
+/* NOSOTROS */
+.nosgrid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;margin-top:52px}
+.nosp{font-size:14px;font-weight:300;line-height:1.8;letter-spacing:-0.165px;color:var(--text-3);margin-bottom:28px;font-feature-settings:var(--ff)}
+.noskpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.noskpi{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r3);padding:16px}
+.noskpin{font-size:30px;font-weight:500;letter-spacing:-0.704px;line-height:1;color:var(--text-1);font-feature-settings:var(--ff)}
+.noskpin span{color:var(--teal)}
+.noskpil{font-size:11px;font-weight:300;letter-spacing:-0.13px;color:var(--text-4);margin-top:4px;font-feature-settings:var(--ff)}
+.nosq{background:var(--bg-surf);border:1px solid var(--bd-sub);border-left:2px solid var(--teal);border-radius:0 var(--r4) var(--r4) 0;padding:30px}
+.nosqt{font-size:15px;font-weight:300;line-height:1.8;letter-spacing:-0.165px;color:var(--text-2);margin-bottom:22px;font-feature-settings:var(--ff)}
+.nosqn{font-size:13px;font-weight:500;letter-spacing:-0.13px;color:var(--text-1);font-feature-settings:var(--ff)}
+.nosqr{font-size:12px;font-weight:300;color:var(--text-4);margin-top:2px;font-feature-settings:var(--ff)}
+.nosqbtns{display:flex;gap:8px;margin-top:20px;padding-top:18px;border-top:1px solid var(--bd-sub);flex-wrap:wrap}
+.nosqb{display:inline-flex;align-items:center;gap:6px;background:var(--teal);color:var(--bg);font-size:12px;font-weight:500;letter-spacing:-0.13px;padding:8px 14px;border-radius:var(--r2);text-decoration:none;border:none;cursor:pointer;transition:all .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.nosqb:hover{background:var(--teal-h)}
+.nosqb svg{width:14px;height:14px;flex-shrink:0}
+.nosqbg{display:inline-flex;align-items:center;gap:6px;background:var(--bg-card);color:var(--text-2);font-size:12px;font-weight:400;letter-spacing:-0.13px;padding:8px 14px;border-radius:var(--r2);border:1px solid var(--bd-std);text-decoration:none;cursor:pointer;transition:all .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.nosqbg:hover{color:var(--text-1);border-color:var(--bd-str)}
+.nosqbg svg{width:13px;height:13px;flex-shrink:0}
+
+/* DIFERENCIADORES */
+.difgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:52px}
+.dif{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r3);padding:22px;transition:border-color .2s}
+.dif:hover{border-color:rgba(135,232,212,.14)}
+.dico{font-size:20px;margin-bottom:10px;display:block}
+.dico svg{width:20px;height:20px;stroke:var(--teal);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dt{font-size:14px;font-weight:600;letter-spacing:-0.165px;color:var(--text-1);margin-bottom:6px;font-feature-settings:var(--ff)}
+.dd{font-size:12px;font-weight:300;line-height:1.65;letter-spacing:-0.13px;color:var(--text-3);font-feature-settings:var(--ff)}
+
+/* PORTFOLIO / DEMOS */
+.demogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:52px}
+.demo-card{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r4);overflow:hidden;transition:border-color .2s,transform .2s}
+.demo-card:hover{border-color:rgba(135,232,212,.18);transform:translateY(-3px)}
+.demo-preview{height:200px;position:relative;overflow:hidden;background:var(--bg-elev)}
+/* Imagen real — encuadra desde arriba sin zoom agresivo */
+.demo-preview img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .5s ease}
+.demo-card:hover .demo-preview img{transform:scale(1.02)}
+/* Preview clickable — toda el área lleva al demo */
+.demo-preview-link{position:absolute;inset:0;z-index:3;cursor:pointer}
+/* Fallback sin imagen */
+.demo-preview-fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.demo-preview-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(25,26,27,0.85) 100%);z-index:1;pointer-events:none}
+.demo-browser{position:absolute;top:10px;left:12px;right:12px;height:22px;background:rgba(8,9,10,0.75);border-radius:4px;display:flex;align-items:center;padding:0 8px;gap:5px;z-index:2;backdrop-filter:blur(8px)}
+.demo-dots{display:flex;gap:4px}
+.demo-dots span{width:6px;height:6px;border-radius:50%;background:var(--bd-str)}
+.demo-url{font-size:9px;font-weight:400;color:var(--text-4);letter-spacing:0.02em;margin-left:6px;font-feature-settings:var(--ff);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo-body{padding:20px 22px}
+.demo-tag{display:inline-flex;align-items:center;background:var(--teal-s);border:1px solid rgba(135,232,212,.12);border-radius:var(--r1);padding:2px 7px;font-size:10px;font-weight:500;color:var(--teal);letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px;font-feature-settings:var(--ff)}
+.demo-name{font-size:16px;font-weight:600;letter-spacing:-0.24px;color:var(--text-1);margin-bottom:6px;font-feature-settings:var(--ff)}
+.demo-desc{font-size:13px;font-weight:300;line-height:1.65;color:var(--text-3);margin-bottom:16px;font-feature-settings:var(--ff)}
+.demo-footer{display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid var(--bd-sub)}
+.demo-tech{display:flex;gap:6px;flex-wrap:wrap}
+.demo-tech span{font-size:10px;font-weight:500;letter-spacing:.03em;color:var(--text-4);background:var(--bg-card2);border:1px solid var(--bd-sub);border-radius:var(--r1);padding:2px 7px;font-feature-settings:var(--ff)}
+.demo-link{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:500;color:var(--teal);text-decoration:none;letter-spacing:-0.13px;transition:color .15s;font-feature-settings:var(--ff);flex-shrink:0;white-space:nowrap}
+.demo-link:hover{color:var(--teal-h)}
+.demo-link svg{width:12px;height:12px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.demo-note{margin-top:28px;background:var(--teal-s3);border:1px solid rgba(135,232,212,.08);border-radius:var(--r3);padding:16px 20px;display:flex;align-items:center;gap:12px}
+.demo-note-ico{width:28px;height:28px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.demo-note-ico svg{width:16px;height:16px;stroke:var(--teal);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.demo-note p{font-size:12px;font-weight:300;line-height:1.65;color:rgba(135,232,212,.55);font-feature-settings:var(--ff)}
+.demo-note a{color:var(--teal);text-decoration:none}
+.demo-note a:hover{text-decoration:underline}
+
+/* FAQ */
+.faqlist{margin-top:52px;border:1px solid var(--bd-sub);border-radius:var(--r4);overflow:hidden}
+.faq-item{border-bottom:1px solid var(--bd-sub)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;background:none;border:none;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;text-align:left;transition:background .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.faq-q:hover{background:var(--bg-panel)}
+.faq-q.open{background:var(--bg-panel)}
+.faq-qt{font-size:14px;font-weight:500;letter-spacing:-0.165px;color:var(--text-1);font-feature-settings:var(--ff);line-height:1.45}
+.faq-ico{width:18px;height:18px;border:1px solid var(--bd-std);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s}
+.faq-q.open .faq-ico{border-color:rgba(135,232,212,.3);background:var(--teal-s);transform:rotate(45deg)}
+.faq-ico svg{width:10px;height:10px;stroke:var(--text-3);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s}
+.faq-q.open .faq-ico svg{stroke:var(--teal)}
+.faq-a{display:none;padding:0 24px 22px;font-size:13px;font-weight:300;line-height:1.75;letter-spacing:-0.13px;color:var(--text-3);font-feature-settings:var(--ff);max-width:700px}
+.faq-a.open{display:block}
+.faq-a a{color:var(--teal);text-decoration:none}
+.faq-a a:hover{text-decoration:underline}
+
+/* COTIZADOR */
+.cotinn{max-width:640px;margin:0 auto;text-align:center}
+.cotf{background:var(--bg-surf);border:1px solid var(--bd-sub);border-radius:var(--r4);padding:28px;margin-top:36px;text-align:left}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-bottom:11px}
+.ffull{margin-bottom:11px}
+.fld{display:flex;flex-direction:column;gap:4px}
+.fld label{font-size:10px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--text-4);font-feature-settings:var(--ff)}
+.fld input,.fld select,.fld textarea{background:rgba(255,255,255,0.03);border:1px solid var(--bd-std);border-radius:var(--r2);padding:9px 12px;font-family:var(--f);font-feature-settings:var(--ff);font-size:13px;font-weight:400;letter-spacing:-0.13px;color:var(--text-1);transition:border-color .15s,background .15s;width:100%}
+.fld input::placeholder,.fld textarea::placeholder{color:var(--text-4)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:rgba(135,232,212,.28);background:var(--bg-card2)}
+.fld select option{background:var(--bg-surf);color:var(--text-1)}
+.fld textarea{min-height:80px;resize:none}
+.fnote{background:var(--teal-s3);border:1px solid rgba(135,232,212,.08);border-radius:var(--r2);padding:9px 13px;font-size:11px;font-weight:300;color:rgba(135,232,212,.45);margin-bottom:11px;font-feature-settings:var(--ff)}
+.fsubmit{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--teal);color:var(--bg);border:none;border-radius:var(--r2);padding:11px;font-family:var(--f);font-feature-settings:var(--ff);font-size:14px;font-weight:500;letter-spacing:-0.13px;cursor:pointer;transition:all .15s}
+.fsubmit:hover{background:var(--teal-h);transform:translateY(-1px)}
+
+/* CTA FINAL */
+.ctafin{padding:96px 24px;border-top:1px solid var(--bd-sub);text-align:center;position:relative;overflow:hidden}
+.ctafingl{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(45,106,79,.1) 0%,transparent 65%);pointer-events:none}
+.ctah{font-size:clamp(30px,4.5vw,56px);font-weight:500;line-height:1.0;letter-spacing:-1.056px;color:var(--text-1);max-width:580px;margin:0 auto 16px;position:relative;font-feature-settings:var(--ff)}
+.ctah em{font-style:normal;color:var(--teal)}
+.ctas{font-size:15px;font-weight:300;letter-spacing:-0.165px;color:var(--text-3);max-width:400px;margin:0 auto 32px;position:relative;font-feature-settings:var(--ff)}
+.ctaact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;position:relative}
+.bwa{display:inline-flex;align-items:center;gap:8px;background:rgba(37,211,102,0.08);color:#87e8c4;font-size:14px;font-weight:500;letter-spacing:-0.13px;padding:10px 20px;border-radius:var(--r2);border:1px solid rgba(37,211,102,0.2);cursor:pointer;text-decoration:none;transition:all .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.bwa:hover{background:rgba(37,211,102,0.13);border-color:rgba(37,211,102,0.32);transform:translateY(-1px)}
+.bwa svg{width:16px;height:16px;flex-shrink:0;fill:currentColor}
+.bmail{display:inline-flex;align-items:center;gap:7px;background:var(--bg-card);color:var(--text-2);font-size:14px;font-weight:400;letter-spacing:-0.13px;padding:10px 20px;border-radius:var(--r2);border:1px solid var(--bd-std);text-decoration:none;transition:all .15s;font-family:var(--f);font-feature-settings:var(--ff)}
+.bmail:hover{color:var(--text-1);border-color:var(--bd-str)}
+
+/* FOOTER */
+footer{border-top:1px solid var(--bd-sub);padding:22px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fln{display:flex;align-items:center;gap:0}
+.fln span{color:var(--teal);font-weight:400}
+.flks{display:flex;gap:18px;flex-wrap:wrap}
+.flks a{font-size:12px;font-weight:400;letter-spacing:-0.13px;color:var(--text-4);text-decoration:none;transition:color .15s;font-feature-settings:var(--ff)}
+.flks a:hover{color:var(--text-2)}
+.fcp{font-size:11px;font-weight:300;color:var(--text-4);font-feature-settings:var(--ff)}
+
+/* WA FLOAT — sofisticado */
+.waf{position:fixed;bottom:24px;right:24px;z-index:800;display:inline-flex;align-items:center;gap:9px;background:rgba(8,9,10,0.82);border:1px solid rgba(37,211,102,0.22);border-radius:var(--r5);padding:10px 16px 10px 12px;text-decoration:none;backdrop-filter:blur(20px) saturate(160%);box-shadow:0 4px 24px rgba(0,0,0,.4),0 0 0 1px rgba(37,211,102,0.06);transition:all .2s}
+.waf:hover{background:rgba(15,16,17,0.92);border-color:rgba(37,211,102,0.38);box-shadow:0 8px 32px rgba(0,0,0,.5),0 0 20px rgba(37,211,102,0.06);transform:translateY(-2px)}
+.waf-ico{width:22px;height:22px;flex-shrink:0;display:grid;place-items:center}
+.waf-ico svg{width:18px;height:18px;fill:#4ade80}
+.waf-text{display:flex;flex-direction:column;gap:1px}
+.waf-label{font-size:11px;font-weight:500;letter-spacing:-0.1px;color:#c6f7e2;font-feature-settings:var(--ff);line-height:1}
+.waf-num{font-size:10px;font-weight:400;letter-spacing:0.02em;color:var(--text-4);font-feature-settings:var(--ff);line-height:1}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.rv.on{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:860px){
+  nav{padding:0 18px;height:56px}
+  .nl-tag{display:none}
+  .nl-txt{gap:0}
+  .nc{display:none}
+  .nb{display:none}
+  .n-ham{display:flex}
+  .hero{padding:80px 18px 56px}
+  .sinner,.spanel .sinner{padding:56px 18px}
+  .pgrid{grid-template-columns:1fr}
+  .sgrid{grid-template-columns:1fr}
+  .progrid{grid-template-columns:1fr 1fr}
+  .nosgrid{grid-template-columns:1fr}
+  .difgrid{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .ctafin{padding:64px 18px}
+  footer{flex-direction:column;align-items:center;text-align:center;padding:24px 18px}
+  .fln{justify-content:center}
+  .flks{justify-content:center}
+  .pbar{gap:20px;justify-content:flex-start}
+  .demogrid{grid-template-columns:1fr 1fr}
+  .waf-text{display:none}
+  .waf{padding:11px}
+  .waf-ico{width:24px;height:24px}
+  .waf-ico svg{width:22px;height:22px}
+}
+
+@media(max-width:480px){
+  .demogrid{grid-template-columns:1fr}
+  .progrid{grid-template-columns:1fr}
+  .ctaact{flex-direction:column;align-items:stretch}
+  .bwa,.bmail{justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nl">
+    <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26" class="nl-sym">
+        <polyline points="10,66 10,18 40,48 70,18 70,66" stroke="#87e8d4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="10" y1="66" x2="70" y2="66" stroke="#87e8d4" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="40" cy="48" r="5" fill="#87e8d4"/>
+      </svg>
+    <div class="nl-txt">
+      <div class="nl-top">
+        <span class="nl-somos">somos</span>
+        <span class="nl-mantra">Mantra</span>
+      </div>
+      <span class="nl-tag">Tecnología que entiende tu negocio</span>
+    </div>
+  </a>
+  <div class="nc">
+    <a href="#servicios" class="na">Servicios</a>
+    <a href="#demos" class="na">Portafolio</a>
+    <a href="#proceso" class="na">Proceso</a>
+    <a href="#nosotros" class="na">Nosotros</a>
+    <a href="/precios.html" class="na">Precios</a>
+    <a href="#faq" class="na">FAQ</a>
+    <a href="#cotizar" class="na">Cotizar</a>
+  </div>
+  <div class="nr">
+    <a href="mailto:andres@somosmantra.com" class="nb">andres@somosmantra.com</a>
+    <a href="https://wa.me/528116089854?text=Hola%2C%20vi%20somosmantra.com%20y%20me%20interesa%20cotizar" target="_blank" class="np">Hablar ahora</a>
+    <button class="n-ham" id="ham" aria-label="Menú" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="nmob" id="nmob">
+  <a href="#servicios" class="na" onclick="closeMenu()">Servicios</a>
+  <a href="#demos" class="na" onclick="closeMenu()">Portafolio</a>
+  <a href="#proceso" class="na" onclick="closeMenu()">Proceso</a>
+  <a href="#nosotros" class="na" onclick="closeMenu()">Nosotros</a>
+  <a href="#faq" class="na" onclick="closeMenu()">FAQ</a>
+  <a href="#cotizar" class="na" onclick="closeMenu()">Cotizar</a>
+  <div class="nmob-ctas">
+    <a href="https://wa.me/528116089854?text=Hola%2C%20vi%20somosmantra.com%20y%20me%20interesa%20cotizar" target="_blank" class="np" onclick="closeMenu()">Hablar ahora</a>
+    <a href="mailto:andres@somosmantra.com" class="nb" onclick="closeMenu()">andres@somosmantra.com</a>
+  </div>
+</div>
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/528116089854?text=Hola%2C%20vi%20somosmantra.com%20y%20me%20interesa%20saber%20m%C3%A1s" target="_blank" class="waf" aria-label="WhatsApp Somos Mantra">
+  <div class="waf-ico">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </div>
+  <div class="waf-text">
+    <span class="waf-label">Escribir a Andrés</span>
+    <span class="waf-num">81 1608 9854</span>
+  </div>
+</a>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hg1"></div><div class="hg2"></div><div class="hg3"></div>
+  <div class="hbadge"><div class="hdot"></div><span class="hbt">Monterrey, NL · Disponible ahora</span></div>
+  <h1 class="hh">Tecnología que <em>entiende</em><br>tu negocio.</h1>
+  <p class="hsub">Páginas web, bots de WhatsApp y sistemas a la medida para <strong>negocios que quieren crecer</strong> sin complicarse la vida con tecnología.</p>
+  <div class="hact">
+    <a href="https://wa.me/528116089854?text=Hola%2C%20quiero%20cotizar" target="_blank" class="bp">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+      Platicamos sin compromiso
+    </a>
+    <a href="#demos" class="bg-btn">Ver portafolio</a>
+  </div>
+  <div class="hpills">
+    <div class="hpill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Entrega en 7 días</div>
+    <div class="hpill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Trato directo siempre</div>
+    <div class="hpill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Soporte post-entrega</div>
+    <div class="hpill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Sin contratos largos</div>
+  </div>
+</section>
+
+<!-- PROOF BAR -->
+<div class="pbar">
+  <div class="pi"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>PYMES en Monterrey</div>
+  <div class="pi"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Empresas de transporte</div>
+  <div class="pi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Respuesta el mismo día</div>
+  <div class="pi"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>81 1608 9854</div>
+</div>
+
+<!-- EL PROBLEMA -->
+<div class="swrap">
+  <div class="sinner">
+    <div class="ey rv">El problema</div>
+    <h2 class="sh rv">Tu negocio crece.<br><em>Tu tecnología, no.</em></h2>
+    <p class="ss rv">La mayoría de negocios en México opera con herramientas que les quedan chicas — no por falta de ganas, sino porque nadie les ha ofrecido algo que entienda su operación.</p>
+    <div class="pgrid rv">
+      <div class="pc">
+        <div class="pnum">01</div>
+        <div class="pico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+        <div class="pt">No te encuentran en internet</div>
+        <p class="pd">Tus clientes buscan en Google y no apareces. O peor, encuentran a tu competencia primero. Sin presencia digital, no existes.</p>
+      </div>
+      <div class="pc">
+        <div class="pnum">02</div>
+        <div class="pico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+        <div class="pt">Atiendes WhatsApp todo el día</div>
+        <p class="pd">Respondes las mismas preguntas una y otra vez. Cotizaciones manuales, clientes que se van porque tardaste en contestar.</p>
+      </div>
+      <div class="pc">
+        <div class="pnum">03</div>
+        <div class="pico"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+        <div class="pt">Tu operación vive en hojas de cálculo</div>
+        <p class="pd">Ventas, clientes, inventario, cobranza — en archivos que se pierden o duplican. Sin un sistema, tomar decisiones es adivinar.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<div class="spanel" id="servicios">
+  <div class="sinner">
+    <div class="ey rv">Lo que hacemos</div>
+    <h2 class="sh rv">Soluciones claras.<br><em>Precios reales.</em></h2>
+    <div class="sgrid rv">
+
+      <!-- OFERTA PRINCIPAL -->
+      <div class="sc feat" style="grid-column:span 2">
+        <div class="sctop">
+          <div class="sbadge">Oferta principal</div>
+          <div class="sico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+          <div class="sname">Landing + WhatsApp conectado</div>
+          <p class="sdesc">Página web diseñada desde cero para tu negocio, con un flujo conectado directo a tu WhatsApp. Tu cliente llega, ve, y te escribe — sin que tú estés al pendiente.</p>
+        </div>
+        <div class="scbody">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+            <div>
+              <div style="font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;font-feature-settings:var(--ff)">Qué incluye</div>
+              <ul class="sflist">
+                <li>Página web hasta 5 secciones</li>
+                <li>Flujo conectado a tu WhatsApp</li>
+                <li>Diseño único con tu identidad</li>
+                <li>2 rondas de revisión incluidas</li>
+                <li>Entrega en 7 días hábiles</li>
+                <li>Pago 50% al iniciar / 50% al entregar</li>
+              </ul>
+            </div>
+            <div>
+              <div style="font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-4);margin-bottom:10px;font-feature-settings:var(--ff)">No incluye</div>
+              <ul style="list-style:none;display:flex;flex-direction:column;gap:7px">
+                <li style="display:flex;align-items:flex-start;gap:8px;font-size:12px;font-weight:300;color:var(--text-4);font-feature-settings:var(--ff)"><span style="color:rgba(255,90,90,.6);margin-top:1px;flex-shrink:0">✕</span>Dominio y hosting <span style="color:var(--teal);font-size:11px;margin-left:2px">(extra opcional $1,800/año)</span></li>
+                <li style="display:flex;align-items:flex-start;gap:8px;font-size:12px;font-weight:300;color:var(--text-4);font-feature-settings:var(--ff)"><span style="color:rgba(255,90,90,.6);margin-top:1px;flex-shrink:0">✕</span>Redacción de textos e imágenes</li>
+                <li style="display:flex;align-items:flex-start;gap:8px;font-size:12px;font-weight:300;color:var(--text-4);font-feature-settings:var(--ff)"><span style="color:rgba(255,90,90,.6);margin-top:1px;flex-shrink:0">✕</span>E-commerce o tienda en línea</li>
+              </ul>
+              <div class="spwrap" style="margin-top:20px">
+                <div class="splbl">Desde</div>
+                <div class="spp">$6,500 MXN<small>pago único</small></div>
+                <div class="spnote">Precio fijo desde la propuesta. Sin sorpresas.</div>
+              </div>
+            </div>
+          </div>
+          <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20vi%20los%20precios%20en%20tu%20p%C3%A1gina%20y%20me%20interesa%20cotizar%20la%20Landing%20%2B%20WhatsApp" target="_blank" class="scta" style="margin-top:20px">Cotizar Landing + WhatsApp →</a>
+        </div>
+      </div>
+
+      <!-- SISTEMA + MANTENIMIENTO stacked -->
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div class="sc" style="flex:1">
+          <div class="sctop">
+            <div class="sico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+            <div class="sname">Sistema / Panel a medida</div>
+            <p class="sdesc">Control de inventario, clientes, pedidos y reportes. Un panel que se adapta exactamente a tu operación.</p>
+          </div>
+          <div class="scbody">
+            <ul class="sflist">
+              <li>Panel web con login por roles</li>
+              <li>Módulo central según tu giro</li>
+              <li>Base de datos + reportes</li>
+              <li>Capacitación incluida</li>
+            </ul>
+            <div class="spwrap">
+              <div class="splbl">Desde</div>
+              <div class="spp">$25,000 MXN<small>cotización según alcance</small></div>
+            </div>
+            <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20me%20interesa%20cotizar%20un%20sistema%20o%20panel%20a%20medida" target="_blank" class="scta">Cotizar sistema →</a>
+          </div>
+        </div>
+
+        <div class="sc" style="border-style:dashed;border-color:rgba(135,232,212,.14)">
+          <div class="sctop" style="padding:18px 22px 14px">
+            <div class="sbadge" style="background:var(--bg-card);color:var(--text-4);border-color:var(--bd-std)">Servicio adicional</div>
+            <div class="sname" style="font-size:14px;margin-top:8px">Mantenimiento mensual</div>
+            <p class="sdesc" style="font-size:12px">Hasta 2 hrs de cambios menores: textos, imágenes, ajustes. <strong style="color:var(--text-2)">No incluye</strong> nuevas funciones ni rediseños.</p>
+          </div>
+          <div class="scbody" style="padding:12px 22px 18px">
+            <div class="spwrap" style="padding-top:0;border-top:none">
+              <div class="spp" style="font-size:20px">$500 MXN<small>/mes — opcional</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p style="font-size:12px;font-weight:300;color:var(--text-4);margin-top:18px;text-align:center;font-feature-settings:var(--ff)">¿Tienes algo diferente en mente? <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20tengo%20una%20idea%20y%20quer%C3%ADa%20ver%20si%20me%20puedes%20apoyar" target="_blank" style="color:var(--teal);text-decoration:none">Escríbeme directamente →</a></p>
+  </div>
+</div>
+
+<!-- PORTAFOLIO / DEMOS -->
+<div class="swrap" id="demos">
+  <div class="sinner">
+    <div class="ey rv">Portafolio</div>
+    <h2 class="sh rv">Trabajo real.<br><em>Resultados reales.</em></h2>
+    <p class="ss rv">Cada proyecto es construido desde cero, pensado para el giro de cada cliente. Estos son algunos ejemplos en vivo.</p>
+    <div class="demogrid rv">
+
+      <!-- Demo: Transportes
+           ★ Cuando tengas el screenshot:
+             1. Guárdalo como /img/preview-transportes.jpg en tu hosting (1200×600px ideal)
+             2. Descomenta la línea <img> y borra el div .demo-preview-fallback -->
+      <div class="demo-card">
+        <div class="demo-preview">
+          <div class="demo-browser">
+            <div class="demo-dots"><span></span><span></span><span></span></div>
+            <span class="demo-url">somosmantra.com/demos/transportes.html</span>
+          </div>
+          <img src="/img/preview-transportes.jpg" alt="Demo Transportes Regio MTY">
+          <!-- <div class="demo-preview-fallback" style="background:linear-gradient(145deg,#051c18 0%,#0a2820 50%,#071f1b 100%)">
+            <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="rgba(135,232,212,0.14)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div> -->
+          <div class="demo-preview-overlay"></div>
+          <a href="https://somosmantra.com/demos/transportes.html" target="_blank" class="demo-preview-link" aria-label="Ver demo Transportes"></a>
+        </div>
+        <div class="demo-body">
+          <div class="demo-tag">Página web</div>
+          <div class="demo-name">Empresa de Transportes</div>
+          <p class="demo-desc">Sitio corporativo para empresa de carga y logística. Diseño oscuro, secciones de servicios, flota y cotización directa a WhatsApp.</p>
+          <div class="demo-footer">
+            <div class="demo-tech"><span>HTML</span><span>CSS</span><span>WhatsApp</span></div>
+            <a href="https://somosmantra.com/demos/transportes.html" target="_blank" class="demo-link">
+              Ver demo <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Demo: Cantería
+           ★ Screenshot → /img/preview-canteria.jpg, luego descomenta <img> y borra fallback -->
+      <div class="demo-card">
+        <div class="demo-preview">
+          <div class="demo-browser">
+            <div class="demo-dots"><span></span><span></span><span></span></div>
+            <span class="demo-url">somosmantra.com/demos/canteria.html</span>
+          </div>
+          <img src="/img/preview-canteria.jpg" alt="Demo La Cantería">
+          <!-- <div class="demo-preview-fallback" style="background:linear-gradient(145deg,#110e09 0%,#1e1810 50%,#150f0a 100%)">
+            <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="rgba(200,169,110,0.14)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div> -->
+          <div class="demo-preview-overlay"></div>
+          <a href="https://somosmantra.com/demos/canteria.html" target="_blank" class="demo-preview-link" aria-label="Ver demo La Cantería"></a>
+        </div>
+        <div class="demo-body">
+          <div class="demo-tag">Página web</div>
+          <div class="demo-name">La Cantería — Cocina de autor</div>
+          <p class="demo-desc">Sitio elegante para restaurante con cocina de autor. Menú visual, filosofía de marca y reservación integrada.</p>
+          <div class="demo-footer">
+            <div class="demo-tech"><span>HTML</span><span>CSS</span><span>Reservaciones</span></div>
+            <a href="https://somosmantra.com/demos/canteria.html" target="_blank" class="demo-link">
+              Ver demo <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Demo: Dental Arce
+           ★ Screenshot → /img/preview-dental.jpg (1200×600px), activa <img> y borra fallback -->
+      <div class="demo-card">
+        <div class="demo-preview">
+          <div class="demo-browser">
+            <div class="demo-dots"><span></span><span></span><span></span></div>
+            <span class="demo-url">somosmantra.com/demos/dental.html</span>
+          </div>
+          <img src="/img/preview-dental.jpg" alt="Demo Dental Arce">
+          <div class="demo-preview-overlay"></div>
+          <a href="https://somosmantra.com/demos/dental.html" target="_blank" class="demo-preview-link" aria-label="Ver demo Dental Arce"></a>
+        </div>
+        <div class="demo-body">
+          <div class="demo-tag">Página web</div>
+          <div class="demo-name">Dental Arce — Clínica dental</div>
+          <p class="demo-desc">Sitio elegante para clínica dental con slider antes/después, calculadora de tratamientos y agenda visual integrada.</p>
+          <div class="demo-footer">
+            <div class="demo-tech"><span>HTML</span><span>CSS</span><span>Agenda</span></div>
+            <a href="https://somosmantra.com/demos/dental.html" target="_blank" class="demo-link">
+              Ver demo <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="demo-note rv">
+      <div class="demo-note-ico">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <p>¿Quieres ver un demo para tu giro — taller mecánico, gym, despacho, inmobiliaria? <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20me%20gustar%C3%ADa%20ver%20un%20demo%20para%20mi%20negocio" target="_blank">Escríbenos y lo armamos sin costo.</a></p>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESO -->
+<div class="swrap" id="proceso">
+  <div class="sinner">
+    <div class="ey rv">Cómo trabajamos</div>
+    <h2 class="sh rv">Sin rodeos.<br><em>Sin sorpresas.</em></h2>
+    <div class="progrid rv">
+      <div class="paso"><div class="pason">01</div><div class="pasot">Platicamos</div><p class="pasod">Nos escribes, nos cuentas qué necesitas. Sin formularios. Respondemos el mismo día.</p></div>
+      <div class="paso"><div class="pason">02</div><div class="pasot">Te cotizamos</div><p class="pasod">Propuesta clara con precio fijo, tiempos definidos y alcance exacto. Sin letra chica ni sorpresas.</p></div>
+      <div class="paso"><div class="pason">03</div><div class="pasot">Entregamos</div><p class="pasod">50% al arrancar, 50% al entregar. En 7 días tienes tu proyecto funcionando — con capacitación incluida.</p></div>
+      <div class="paso"><div class="pason">04</div><div class="pasot">Te acompañamos</div><p class="pasod">Soporte directo por WhatsApp, sin tickets ni esperas. No desaparecemos al entregar.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- NOSOTROS -->
+<div class="spanel" id="nosotros">
+  <div class="sinner">
+    <div class="ey rv">Por qué nosotros</div>
+    <h2 class="sh rv">No somos una agencia <em>más.</em></h2>
+    <div class="nosgrid">
+      <div class="rv">
+        <p class="nosp">En Somos Mantra no hay ejecutivos de cuenta ni call centers. Hablas directamente con quien resuelve — alguien que conoce cómo operan los negocios en México y entiende tus necesidades desde el primer día.</p>
+        <div class="noskpis">
+          <div class="noskpi"><div class="noskpin">7<span>d</span></div><div class="noskpil">Entrega promedio</div></div>
+          <div class="noskpi"><div class="noskpin">1<span>×</span></div><div class="noskpil">Contacto siempre directo</div></div>
+          <div class="noskpi"><div class="noskpin">∞</div><div class="noskpil">Soporte post-entrega</div></div>
+          <div class="noskpi"><div class="noskpin">0</div><div class="noskpil">Contratos largos</div></div>
+        </div>
+      </div>
+      <div class="nosq rv">
+        <p class="nosqt">"En Somos Mantra no hay intermediarios. Hablas directo conmigo — quien diseña, construye y entrega. Eso es exactamente lo que te prometemos."</p>
+        <div class="nosqn">Andrés Tobón</div>
+        <div class="nosqr">Fundador · Somos Mantra · Monterrey, NL</div>
+        <div class="nosqbtns">
+          <a href="https://wa.me/528116089854?text=Hola%20Andr%C3%A9s%2C%20quiero%20platicar%20sobre%20mi%20negocio" target="_blank" class="nosqb">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribir a Andrés
+          </a>
+          <a href="mailto:andres@somosmantra.com" class="nosqbg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            andres@somosmantra.com
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="difgrid" style="margin-top:32px">
+      <div class="dif rv"><span class="dico"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><div class="dt">Entrega en 7 días</div><p class="dd">Tiempos definidos desde el inicio. Sin proyectos que se alargan ni fechas que se mueven.</p></div>
+      <div class="dif rv"><span class="dico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span><div class="dt">Trato directo siempre</div><p class="dd">Tu número va directo a quien desarrolla y entrega. Sin intermediarios, sin "le pasamos su caso".</p></div>
+      <div class="dif rv"><span class="dico"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><div class="dt">Entendemos tu operación</div><p class="dd">Nos involucramos en tu negocio desde el primer día para que la solución tenga sentido real.</p></div>
+      <div class="dif rv"><span class="dico"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><div class="dt">Crecemos contigo</div><p class="dd">Empezamos con lo que necesitas hoy. Cuando crezcas, tenemos la solución para el siguiente paso.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="swrap" id="faq">
+  <div class="sinner">
+    <div class="ey rv">Preguntas frecuentes</div>
+    <h2 class="sh rv">Lo que todos<br><em>preguntan primero.</em></h2>
+    <p class="ss rv" style="margin-bottom:0">Si tienes una duda que no está aquí, escríbenos — respondemos el mismo día.</p>
+    <div class="faqlist rv">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Realmente entregan en 7 días?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Sí, para páginas web y bots de WhatsApp de alcance estándar. Al iniciar el proyecto definimos juntos el alcance exacto — si hay funciones adicionales, te avisamos desde el inicio si el tiempo cambia. Nunca te dejamos esperando sin saber qué pasa.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Cuánto cuesta realmente? ¿Hay costos ocultos?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">La oferta principal — Landing + WhatsApp conectado — arranca desde $6,500 MXN pago único. El dominio y hosting son opcionales ($1,800/año). El esquema de pago es siempre 50% al iniciar y 50% al entregar. El mantenimiento mensual ($500 MXN/mes) incluye hasta 2 horas de cambios menores — es completamente opcional y sin contrato. <a href="/precios.html">Ver página de precios completa →</a></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Con quién voy a hablar durante el proyecto?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Directamente con Andrés, el fundador — quien también diseña y construye. No hay ejecutivos de cuenta, no hay "te paso con el equipo técnico". El número (81 1608 9854) es el mismo con el que trabajarás durante todo el proyecto y después.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Qué pasa si necesito cambios después de la entrega?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Durante el proyecto tienes rondas de revisión incluidas. Una vez entregado, los cambios menores están cubiertos en el plan de mantenimiento mensual. Para funciones nuevas o cambios mayores, cotizamos por separado — siempre con precio fijo y sin compromiso.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Mi negocio necesita una página web si ya tengo redes sociales?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Las redes sociales son prestadas — Instagram o Facebook pueden cambiar sus algoritmos o cerrar tu cuenta en cualquier momento. Una página web es tuya: genera confianza, aparece en Google y funciona 24/7 sin depender de ninguna plataforma. Es la base de tu presencia digital.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿El bot de WhatsApp reemplaza a mi equipo de ventas?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">No — lo complementa. El bot responde preguntas frecuentes, califica leads, envía cotizaciones estándar y agenda citas, 24/7. Cuando el cliente ya está listo para hablar, te llega un lead calificado. Tu equipo cierra, el bot filtra.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Trabajan solo con negocios en Monterrey?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Estamos basados en Monterrey, NL, pero trabajamos con clientes de toda la República Mexicana. Todo el proceso puede ser 100% remoto por WhatsApp y videollamada. Si estás en Monterrey y prefieres reunión presencial, con gusto la agendamos.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">¿Puedo ver ejemplos de trabajo antes de contratar?</span><div class="faq-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button><div class="faq-a">Sí — puedes ver demos reales en la sección de <a href="#demos">Portafolio</a> arriba. Si quieres algo específico para tu giro, <a href="https://wa.me/528116089854?text=Hola%2C%20quisiera%20ver%20un%20demo%20para%20mi%20giro" target="_blank">escríbenos</a> y armamos un demo sin costo.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- COTIZADOR -->
+<div class="swrap" id="cotizar">
+  <div class="sinner">
+    <div class="cotinn">
+      <div class="ey rv" style="justify-content:center">Cotización rápida</div>
+      <h2 class="sh rv" style="text-align:center;letter-spacing:-1.056px">Cuéntanos qué necesitas.<br><em>Te respondemos hoy.</em></h2>
+      <p class="ss rv" style="max-width:440px;margin:0 auto;text-align:center">Llena el formulario y te contactamos por WhatsApp con una propuesta a tu medida.</p>
+      <div class="cotf rv">
+        <div class="fgrid">
+          <div class="fld"><label>Tu nombre</label><input type="text" id="f-nombre" placeholder="Juan García" autocomplete="name"></div>
+          <div class="fld"><label>WhatsApp</label><input type="tel" id="f-wa" placeholder="81 1234 5678" autocomplete="tel"></div>
+          <div class="fld"><label>Giro de tu negocio</label><input type="text" id="f-giro" placeholder="Ej: Transporte, Clínica, Taller..."></div>
+          <div class="fld"><label>Servicio de interés</label>
+            <select id="f-servicio">
+              <option value="">Selecciona una opción</option>
+              <option>Página web profesional</option>
+              <option>Bot de WhatsApp</option>
+              <option>Sistema ERP / gestión</option>
+              <option>Paquete completo (Web + Bot)</option>
+              <option>No sé aún — quiero asesoría</option>
+            </select>
+          </div>
+        </div>
+        <div class="ffull">
+          <div class="fld"><label>¿Cuál es tu principal problema hoy?</label><textarea id="f-problema" placeholder="Cuéntanos brevemente qué quieres resolver o mejorar en tu negocio..."></textarea></div>
+        </div>
+        <div class="fnote">Al enviar se abrirá WhatsApp con tu información pre-llenada. Respondemos el mismo día en horario hábil.</div>
+        <button class="fsubmit" onclick="enviarCotizacion()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enviar cotización por WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA FINAL -->
+<section class="ctafin">
+  <div class="ctafingl"></div>
+  <h2 class="ctah rv">Tu negocio merece<br>tecnología que <em>funcione.</em></h2>
+  <p class="ctas rv">Sin contratos largos ni letra chica. Solo soluciones que funcionan, entregadas a tiempo, con soporte real de quien las construyó.</p>
+  <div class="ctaact rv">
+    <a href="https://wa.me/528116089854?text=Hola%2C%20quiero%20saber%20c%C3%B3mo%20pueden%20ayudar%20a%20mi%20negocio" target="_blank" class="bwa">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      81 1608 9854 · Escribir a Andrés →
+    </a>
+    <a href="mailto:andres@somosmantra.com" class="bmail">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      andres@somosmantra.com
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fln">
+    <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" width="18" height="18" style="flex-shrink:0">
+      <polyline points="10,66 10,18 40,48 70,18 70,66" stroke="#87e8d4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="10" y1="66" x2="70" y2="66" stroke="#87e8d4" stroke-width="3.4" stroke-linecap="round"/>
+      <circle cx="40" cy="48" r="5" fill="#87e8d4"/>
+    </svg>
+    <div style="display:flex;flex-direction:column;gap:2px;margin-left:8px">
+      <div style="display:flex;align-items:baseline;gap:4px">
+        <span style="font-family:'Inter',sans-serif;font-size:10px;font-weight:300;letter-spacing:.06em;color:rgba(247,248,248,.4);text-transform:lowercase">somos</span>
+        <span style="font-family:'Syne',sans-serif;font-size:14px;font-weight:800;letter-spacing:-.01em;color:var(--text-3);text-transform:uppercase">Mantra</span>
+      </div>
+      <span style="font-family:'Inter',sans-serif;font-size:8px;font-weight:400;letter-spacing:.1em;color:var(--teal);text-transform:uppercase;opacity:.7">Tecnología que entiende tu negocio</span>
+    </div>
+  </div>
+  <div class="flks">
+    <a href="#servicios">Servicios</a>
+    <a href="#demos">Portafolio</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#faq">FAQ</a>
+    <a href="mailto:andres@somosmantra.com">Email</a>
+    <a href="https://wa.me/528116089854" target="_blank">WhatsApp</a>
+  </div>
+  <div class="fcp">© 2026 Somos Mantra · Monterrey, NL · 81 1608 9854</div>
+</footer>
+
+<script>
+/* SCROLL NAV */
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').style.borderBottomColor =
+    window.scrollY > 40 ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.05)'
+})
+
+/* REVEAL */
+const obs = new IntersectionObserver(e=>{
+  e.forEach(x=>{ if(x.isIntersecting) x.target.classList.add('on') })
+},{threshold:.1})
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el))
+
+/* MOBILE MENU */
+function toggleMenu(){
+  const ham  = document.getElementById('ham')
+  const menu = document.getElementById('nmob')
+  const open = menu.classList.toggle('open')
+  ham.classList.toggle('open', open)
+  document.body.style.overflow = open ? 'hidden' : ''
+}
+function closeMenu(){
+  document.getElementById('ham').classList.remove('open')
+  document.getElementById('nmob').classList.remove('open')
+  document.body.style.overflow = ''
+}
+document.addEventListener('click', e=>{
+  const menu = document.getElementById('nmob')
+  const ham  = document.getElementById('ham')
+  if(menu.classList.contains('open') && !menu.contains(e.target) && !ham.contains(e.target)){
+    closeMenu()
+  }
+})
+
+/* FAQ */
+function toggleFaq(btn){
+  const isOpen = btn.classList.contains('open')
+  document.querySelectorAll('.faq-q').forEach(b=>b.classList.remove('open'))
+  document.querySelectorAll('.faq-a').forEach(a=>a.classList.remove('open'))
+  if(!isOpen){
+    btn.classList.add('open')
+    btn.nextElementSibling.classList.add('open')
+  }
+}
+
+/* COTIZADOR */
+function enviarCotizacion(){
+  const nombre   = document.getElementById('f-nombre').value.trim()
+  const wa       = document.getElementById('f-wa').value.trim()
+  const giro     = document.getElementById('f-giro').value.trim()
+  const servicio = document.getElementById('f-servicio').value
+  const problema = document.getElementById('f-problema').value.trim()
+  if(!nombre || !wa || !servicio){
+    alert('Por favor completa tu nombre, WhatsApp y el servicio de interés.')
+    return
+  }
+  const msg = `Hola Andrés 👋\n\nMe llegó tu página de Somos Mantra y me interesa cotizar.\n\n*Nombre:* ${nombre}\n*WhatsApp:* ${wa}\n*Giro del negocio:* ${giro||'No especificado'}\n*Servicio de interés:* ${servicio}\n*Mi situación:* ${problema||'Me gustaría platicar más sobre mis necesidades'}\n\n¿Podemos hablar?`
+  window.open(`https://wa.me/528116089854?text=${encodeURIComponent(msg)}`,'_blank')
+}
+</script>
+</body>
+</html>
